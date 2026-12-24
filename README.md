@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Shrayan Sarkar
 
-<!--
-**sarkarshrayan2-max/sarkarshrayan2-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior AI Engineer at **Resurgenix Technologies** & B.Tech student at **Guru Nanak Institute of Technology, Kolkata**.
+I build production, self-hosted AI systems — from hybrid RAG pipelines to full-stack containerized deployments.
 
-Here are some ideas to get you started:
+### Featured Project
+- **[KOGNIT](https://github.com/sarkarshrayan2-max/Kognit-)** — Self-hosted, evidence-grounded academic RAG platform
+  - Hybrid retrieval: Dense (`bge-large-en-v1.5`) + Sparse (`BM25`) + RRF + Cross-Encoder reranking
+  - Production stack: FastAPI · LangGraph · Qdrant · PostgreSQL 17 · Redis 7 · React · Docker · Cloudflare Tunnel
+  - Hardened with HttpOnly JWT cookies, CSRF protection, 4-role RBAC, and Redis rate limiting
+  - **147/147** automated tests passing (unit, security, RBAC & E2E)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+`Python` · `FastAPI` · `LangGraph` · `React` · `Docker` · `PostgreSQL` · `Redis` · `Qdrant` · `Cloudflare`
+
+### Connect
+- LinkedIn: [linkedin.com/in/shrayansarkar-ai](https://www.linkedin.com/in/shrayansarkar-ai)
+- Live Project: [kognit.space](https://kognit.space)
