@@ -2,8 +2,9 @@ name: KOGNIT Daily Uptime Check
 
 on:
   schedule:
-    # 06:00 UTC = 11:30 AM IST (college hours)
+    # 06:00 UTC = 11:30 AM IST, 10:30 UTC = 4:00 PM IST (college hours)
     - cron: "0 6 * * *"
+    - cron: "30 10 * * *"
   workflow_dispatch:
 
 permissions:
