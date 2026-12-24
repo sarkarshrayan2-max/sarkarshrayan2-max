@@ -61,21 +61,6 @@
 
 ---
 
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sarkarshrayan2-max&show_icons=true&bg_color=0B1117&border_color=1E293B&title_color=2DD4BF&text_color=CBD5E1&icon_color=10B981&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarkarshrayan2-max&layout=compact&bg_color=0B1117&border_color=1E293B&title_color=2DD4BF&text_color=CBD5E1&hide_border=false" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=sarkarshrayan2-max&background=0B1117&border=1E293B&stroke=1E293B&ring=10B981&fire=2DD4BF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=2DD4BF&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
-</div>
-
----
-
 <div align="center">
 
 <!-- Animated Wave Footer -->
