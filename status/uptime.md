@@ -5,3 +5,4 @@ Daily health check for `https://kognit.space/api/health` (runs at 11:30 AM IST).
 | Date (UTC) | HTTP Status | Latency | Result |
 | --- | --- | --- | --- |
 | 2026-12-24 14:50 UTC | `530` | `0.10s` | 🔴 Offline (Tunnel 1033) |
+| 2026-12-25 12:48 UTC | `503` | `0.06s` | 🟡 HTTP 503 |
